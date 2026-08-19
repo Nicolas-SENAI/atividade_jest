@@ -1,0 +1,12 @@
+Por que é importante testar os valores 99, 100 e 101?
+Por que é importante testar os valores 499, 500 e 501?
+
+R: É importante testar os valores citados por que valores como '99' e '499' representam os extremos de cada regra de negócio
+ implementada no código, então testar eses extremos nos da mais garantia que as funções foram inseridas corretamente.
+
+Testar apenas uma compra de R$ 200 seria suficiente para garantir que a função está correta?
+Explique.
+
+R: Não, pois as funções geralmente possuirem mais de um parâmetro (que em nosso caso são os quatro 'if' da função 'calcularDesconto') da função 
+e todos eles precisam ser corretamente testados para garantir que funcionam. Além disso, do mesmo jeito que foi explicado na questão anterior,
+ é importante testar os extremos das regras de negócio para averiguar se não foi feito nenhum erro de lógica ou de digitação.
